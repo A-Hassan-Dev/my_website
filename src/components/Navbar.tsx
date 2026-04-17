@@ -43,7 +43,7 @@ function Navbar() {
     {
       title: "Download CV",
       icon: <IconDownload />,
-      href: "/my_cv.pdf",
+      href: "https://drive.google.com/file/d/1BCcLMOcgxJTHZT30a-_R-Z3SNwWNlQyV/view?usp=sharing",
     },
   ];
 
